@@ -1,0 +1,16 @@
+{
+  "DFFlagInterpolationAwareTargetTime": "True",
+  "DFFlagSimPreserveOwnerPvForInterpolation": "True",
+  "DFFlagDebugDisableMultiRotationInterpolation": "True",
+  "FFlagSlimDisableAnimationInterpolation": "True",
+  "FFlagSlimDisableAnimationInterpolationWhenModelStreamedIn3": "True",
+  "DFIntAnimationLodThrottleMaxFramesToSkip": "12",
+  "DFFlagAnimationThrottlingInertialization": "False",
+  "FFlagSupportAnimatorInertialBlending": "False",
+  "DFFlagAnimatorKeepInertialBlendOnRigRebuild": "False",
+  "DFIntAnimationLodDistanceMaxLod0": "10",
+  "DFIntAnimationLodDistanceMaxLod1": "40",
+  "DFIntAnimationLodOutsideFrustumDistanceMaxLod0": "10",
+  "DFFlagDowngradeCurveAnimationSampleRate": "True",
+  "FFlagSlimDisableAnimationInterpolation": "True",
+}
