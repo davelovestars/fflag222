@@ -12,5 +12,5 @@
   "DFIntAnimationLodDistanceMaxLod1": "40",
   "DFIntAnimationLodOutsideFrustumDistanceMaxLod0": "10",
   "DFFlagDowngradeCurveAnimationSampleRate": "True",
-  "FFlagSlimDisableAnimationInterpolation": "True",
+  "FFlagSlimDisableAnimationInterpolation": "True"
 }
